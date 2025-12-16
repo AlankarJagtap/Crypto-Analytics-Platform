@@ -1,0 +1,6 @@
+streamlit
+websockets
+pandas
+numpy
+statsmodels
+plotly
