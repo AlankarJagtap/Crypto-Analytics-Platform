@@ -25,13 +25,14 @@ class Resampler:
     """
 
     SUPPORTED_TIMEFRAMES = {
-        "1s": "1S",
-        "5s": "5S",
-        "10s": "10S",
-        "30s": "30S",
-        "1min": "1T",
-        "5min": "5T",
+        "1s": "1s",
+        "5s": "5s",
+        "10s": "10s",
+        "30s": "30s",
+        "1min": "1min",
+        "5min": "5min",
     }
+
 
     def __init__(self, tick_df: pd.DataFrame):
         """
